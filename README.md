@@ -7,7 +7,7 @@ Containers (outside sizes from makers' sheets): 12 oz long-neck, 12 oz stubby an
 This repository holds the setup files for the **hosted** Driglass MCP server. There is nothing to install or run:
 
 ```
-https://drint.io/driglass/mcp
+https://driglass.drint.io/mcp
 ```
 
 - Transport: Streamable HTTP
@@ -25,12 +25,12 @@ https://drint.io/driglass/mcp
 
 ### Claude (claude.ai, Claude Desktop)
 
-Settings → Connectors → **Add custom connector** → URL `https://drint.io/driglass/mcp`.
+Settings → Connectors → **Add custom connector** → URL `https://driglass.drint.io/mcp`.
 
 ### Claude Code
 
 ```bash
-claude mcp add --transport http driglass https://drint.io/driglass/mcp
+claude mcp add --transport http driglass https://driglass.drint.io/mcp
 ```
 
 Or install it as a plugin from this repository:
@@ -42,7 +42,7 @@ Or install it as a plugin from this repository:
 
 ### ChatGPT
 
-Settings → Apps & Connectors → Advanced → Developer mode → **Create** → MCP server URL `https://drint.io/driglass/mcp`, no authentication.
+Settings → Apps & Connectors → Advanced → Developer mode → **Create** → MCP server URL `https://driglass.drint.io/mcp`, no authentication.
 
 ### Cursor
 
@@ -51,19 +51,19 @@ Add to `~/.cursor/mcp.json`:
 ```json
 {
   "mcpServers": {
-    "driglass": { "url": "https://drint.io/driglass/mcp" }
+    "driglass": { "url": "https://driglass.drint.io/mcp" }
   }
 }
 ```
 
 ### VS Code (GitHub Copilot)
 
-Command Palette → **MCP: Add Server** → HTTP → `https://drint.io/driglass/mcp`. Or add to `.vscode/mcp.json`:
+Command Palette → **MCP: Add Server** → HTTP → `https://driglass.drint.io/mcp`. Or add to `.vscode/mcp.json`:
 
 ```json
 {
   "servers": {
-    "driglass": { "type": "http", "url": "https://drint.io/driglass/mcp" }
+    "driglass": { "type": "http", "url": "https://driglass.drint.io/mcp" }
   }
 }
 ```
@@ -80,12 +80,12 @@ Add to `~/.codex/config.toml`:
 
 ```toml
 [mcp_servers.driglass]
-url = "https://drint.io/driglass/mcp"
+url = "https://driglass.drint.io/mcp"
 ```
 
 ### Windsurf, Cline, Kiro, goose and other clients
 
-Use any "remote / Streamable HTTP server" option with the URL `https://drint.io/driglass/mcp`. No headers and no key are needed.
+Use any "remote / Streamable HTTP server" option with the URL `https://driglass.drint.io/mcp`. No headers and no key are needed.
 
 ## Try it
 

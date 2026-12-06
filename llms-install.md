@@ -9,7 +9,7 @@ Driglass is a hosted MCP server. There is nothing to clone, build or install, it
   "mcpServers": {
     "driglass": {
       "type": "streamableHttp",
-      "url": "https://drint.io/driglass/mcp"
+      "url": "https://driglass.drint.io/mcp"
     }
   }
 }

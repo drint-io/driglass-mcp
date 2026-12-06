@@ -3,7 +3,7 @@
   "name": "io.drint/driglass",
   "title": "Driglass",
   "description": "Sizes, print zones and screen counts for printing straight on glass bottles and drinking glasses.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "icons": [
     {
       "src": "https://drint.io/brand/driglass/favicon.svg",
@@ -18,7 +18,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://drint.io/driglass/mcp"
+      "url": "https://driglass.drint.io/mcp"
     }
   ]
 }

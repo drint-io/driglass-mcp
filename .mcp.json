@@ -2,7 +2,7 @@
   "mcpServers": {
     "driglass": {
       "type": "http",
-      "url": "https://drint.io/driglass/mcp"
+      "url": "https://driglass.drint.io/mcp"
     }
   }
 }
